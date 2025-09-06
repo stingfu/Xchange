@@ -1,0 +1,14 @@
+# Core dependencies
+aiohttp==3.9.1          # For async HTTP requests
+websockets==12.0        # For WebSocket connections
+redis==5.0.1           # For Redis database connection
+python-dotenv==1.0.0   # For environment variables
+
+# Web scraping dependencies
+beautifulsoup4==4.12.3  # For HTML parsing
+brotli==1.1.0          # For decompression
+certifi                # For SSL certificates
+playwright==1.40.0     # For browser automation
+
+# Optional dependencies
+selenium==4.15.2       # Alternative browser automation (optional)
